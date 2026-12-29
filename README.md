@@ -1,16 +1,15 @@
-### Airbnb Listings EDA Project (New York) 
+# Airbnb Listings EDA Project (New York) 
 
 ---
 
 ## Project Overview
 This project performs full **Data Cleaning** on New York Airbnb data.
 
----
-
 ## 🛠️ Tools
 Python · Pandas · Jupyter Notebook
  
 ---
+
 ## The steps covered are:
 1. Load Data - Import the raw CSV in Jupyter Notebook 
 2. Explore - Inspect columns, dtypes, and missing values
@@ -20,11 +19,6 @@ Python · Pandas · Jupyter Notebook
 6. Handle Missing Values - Drop high-NaN columns and remaining NaN rows
 7. Clean Individual Columns - Fix encoding issues and convert types
 8. Export - Save the cleaned dataset as a CSV
-
----
-
-## Objective
-The goal of this project is to improve our data cleaning skills.
 
 ---
 
