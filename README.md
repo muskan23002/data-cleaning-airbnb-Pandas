@@ -1,4 +1,4 @@
-# Airbnb Listings EDA Project (New York) 
+# 🏠 Airbnb Data Cleaning using Pandas (New York) 
 
 ---
 
@@ -11,14 +11,14 @@ Python · Pandas · Jupyter Notebook
 ---
 
 ## The steps covered are:
-1. Load Data - Import the raw CSV in Jupyter Notebook 
-2. Explore - Inspect columns, dtypes, and missing values
-3. Drop Redundant Columns - Remove low-quality or irrelevant features
-4. Rename Columns - Standardise to UPPER_CASE
-5. Remove Duplicates - Detect and drop exact duplicate rows
-6. Handle Missing Values - Drop high-NaN columns and remaining NaN rows
-7. Clean Individual Columns - Fix encoding issues and convert types
-8. Export - Save the cleaned dataset as a CSV
+1. **Load Data** - Import the raw CSV in Jupyter Notebook 
+2. **Explore** - Inspect columns, dtypes, and missing values
+3. **Drop Redundant Columns** - Remove low-quality or irrelevant features
+4. **Rename Columns** - Standardise to lower_case
+5. **Remove Duplicates** - Detect and drop exact duplicate rows
+6. **Handle Missing Values** - Drop high-NaN columns and remaining NaN rows
+7. **Clean Individual Columns** - Fix encoding issues and convert types
+8. **Export** - Save the cleaned dataset as a CSV
 
 ---
 
@@ -42,13 +42,13 @@ The dataset contains **102599  rows** and **26 column**, including:
 ### 1. Data Cleaning
 Kept only 18 useful columns
 - Create a working copy of the dataframe 
-- **Handle missing data**:'reviews per month', 'review rate number', 'calculated host listings count', 'availability 365', 'house_rules', 'license' had null_values.
+- **Handle missing data**: `reviews per month`, `review rate number`, `calculated host listings count`, `availability 365`, `house_rules`, `license` had null_values.
 - Removed **541 duplicate** rows
 - Handled missing values via individual columns (NaN_values) 
-- Convert boolean True/False values in `instant_bookable` to 1/0 integers
+- Convert boolean True/False values in `instant_bookable` to **1/0 integers**
 - Clean **PRICE and SERVICE_FEE** (Both columns has strings with currency symbols (eg.$) and change dtype from string(object) to int.
 - **Reset the index** after dropping duplicates and NaN rows
-- Found 12 listings with **negative minimum nights**, which is not possible
+- Found 12 listings with **negative minimum nights**, which is not possible, so remove 12 negative_rows
 
 ---
 
